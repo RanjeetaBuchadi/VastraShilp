@@ -1,0 +1,121 @@
+/* Section Container */
+.best-sellings {
+  padding: 40px 2rem;
+  text-align: center;
+  background: #fffdf5;
+  font-family: "Poppins", sans-serif;
+}
+.best-sellings h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color:#860f10;
+}
+
+/* Grid Layout */
+.best-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+/* Card */
+.best-card {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover */
+.best-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  border-color: #b87171;
+  background-color: #fffdf8;
+}
+
+/* ✅ Image */
+.best-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+/* No zoom on hover */
+.best-card:hover img {
+  transform: none;
+}
+
+/* ✅ Content */
+.best-card-content {
+  padding: 10px 8px 12px;
+  text-align: center;
+}
+
+/* ✅ Title / Heading */
+.best-card-content h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #6b2e1f; /* rich brown tone */
+  margin-bottom: 8px;
+}
+
+/* Description */
+.best-desc {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+/* ✅ Price Section */
+.best-price {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #860f10;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 8px;
+}
+
+.discount-price {
+  color: #860f10;
+  font-weight: 700;
+}
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .best-card img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .best-card img {
+    height: 180px;
+  }
+  .best-card {
+    max-width: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .best-card img {
+    height: 160px;
+  }
+  .best-card {
+    max-width: 200px;
+  }
+}

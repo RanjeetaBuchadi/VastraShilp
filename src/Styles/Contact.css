@@ -1,0 +1,148 @@
+/* ===============================
+   Contact Section Background
+================================= */
+.contact-section {
+  position: relative;
+  padding: 1rem 1rem 1.5rem;
+  text-align: center;
+  background: url("https://img.freepik.com/premium-photo/designer-sarees-diwali-background_1327556-2410.jpg?w=996")
+    center/cover no-repeat;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+/* Pattern Overlay */
+.contact-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("https://img.freepik.com/premium-photo/close-up-image-sari-india-traditional-clothing-background-website-prints-digital_800563-1198.jpg?w=900")
+    center/cover no-repeat;
+  opacity: 0.07;
+  z-index: 0;
+}
+
+/* ===============================
+   Heading
+================================= */
+.contact-section h2 {
+  font-size: 2.4rem;
+  color: #860f10;
+  font-family: "Playfair Display", serif;
+  margin-top: 0.3rem;
+  margin-bottom: 0.6rem; /* small gap added */
+  position: relative;
+  z-index: 2;
+  text-transform: uppercase;
+  animation: fadeInDown 0.8s ease;
+}
+
+/* ===============================
+   Description Paragraph
+================================= */
+.contact-section p {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto 1rem; /* small gap below */
+  background: rgba(255, 255, 255, 0.55);
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  backdrop-filter: blur(3px);
+  position: relative;
+  z-index: 2;
+  animation: fadeInUp 0.8s ease;
+}
+
+/* ===============================
+   Contact Form
+================================= */
+.contact-form {
+  max-width: 550px;
+  margin: 0.5rem auto 0; /* small space before fields */
+  padding: 0;
+  background: transparent;
+  position: relative;
+  z-index: 2;
+  animation: fadeInUp 0.9s ease;
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 1rem; /* small balanced spacing */
+  text-align: left;
+}
+
+/* Labels */
+.form-group label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #860f10;
+  margin-bottom: 0.3rem;
+  font-family: "Playfair Display", serif;
+  display: block;
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #a87c6f;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.85);
+  outline: none;
+  font-family: "Poppins", sans-serif; /* matches button now */
+  transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #860f10;
+  box-shadow: 0 0 6px rgba(134, 15, 16, 0.2);
+}
+
+/* ===============================
+   Submit Button
+================================= */
+.contact-btn {
+  padding: 0.7rem 1.4rem;
+  background-color: #860f10;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+
+  /* ✔ Matches input text now */
+  font-size: 0.95rem;
+  font-family: "Poppins", sans-serif;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 0.3rem;
+}
+
+.contact-btn:hover {
+  background-color: #a11718;
+  transform: scale(1.03);
+}
+
+/* ===============================
+   Animations
+================================= */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-25px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(25px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .contact-section h2 { font-size: 2rem; }
+  .contact-section p { font-size: 0.95rem; }
+}

@@ -1,0 +1,157 @@
+/* ====== Section Heading (OUTSIDE main section) ====== */
+.why-choose-heading {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #6e1b1b;
+  font-weight: 700;
+  margin: 0; /* completely removed all margins */
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fffdf5; /* same background as section */
+}
+
+/* ====== Section Layout ====== */
+.why-choose-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* ensures equal height visually */
+  flex-wrap: wrap;
+  background: #fffdf5;
+  padding: 60px 4rem;
+  font-family: "Poppins", sans-serif;
+  gap: 3rem;
+  box-sizing: border-box;
+}
+
+/* ====== Left Side ====== */
+.why-left {
+  flex: 1;
+  min-width: 340px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* balances text + images */
+}
+
+.why-left p {
+  color: #444;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+/* ====== Image Grid ====== */
+.why-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.why-images img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.why-images img:hover {
+  transform: scale(1.05);
+}
+
+/* ====== Right Side ====== */
+.why-right {
+  flex: 1;
+  min-width: 340px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  align-content: start;
+}
+
+.why-feature {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.8rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.why-feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  background-color: #fdf0ef;
+  border-color: #6e1b1b;
+}
+
+.why-number {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #6e1b1b;
+  margin-bottom: 0.8rem;
+}
+
+.why-feature h4 {
+  font-size: 1.1rem;
+  color: #000;
+  margin-bottom: 0.6rem;
+}
+
+.why-feature p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* ====== Responsive Design ====== */
+@media (max-width: 1024px) {
+  .why-right {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .why-choose-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 50px 2rem;
+  }
+
+  .why-left,
+  .why-right {
+    width: 100%;
+  }
+
+  .why-right {
+    grid-template-columns: 1fr;
+  }
+
+  .why-images {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-choose-heading {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .why-images {
+    grid-template-columns: 1fr;
+  }
+
+  .why-images img {
+    height: 180px;
+  }
+
+  .why-choose-heading {
+    font-size: 2rem;
+  }
+
+  .why-feature {
+    padding: 1.3rem;
+  }
+}

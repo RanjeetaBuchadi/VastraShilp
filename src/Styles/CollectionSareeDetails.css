@@ -1,0 +1,312 @@
+/* ------------------------ Global / Page wrapper ------------------------ */
+:root{
+  --bg: #fffdf5;        /* page background / review & similar bg */
+  --accent: #860f10;    /* brownish-red */
+  --muted: #666;
+  --gold: #e3b341;
+  --card-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  --container-max: 1280px;
+}
+
+*{box-sizing:border-box}
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #222;
+}
+
+/* ------------------------ Main details wrapper ------------------------ */
+.details-container {
+  width: 94%;
+  max-width: var(--container-max);
+  margin: 24px auto;
+  padding: 18px 0;
+}
+
+/* ---------- Product row (thumbs + main + info) ---------- */
+.product-row{
+  display:flex;
+  gap:24px;
+  align-items:flex-start;
+  flex-wrap:wrap;
+}
+
+/* thumbnails */
+.thumbs-column{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  flex: 0 0 auto;
+}
+.thumb-img{
+  width:70px;
+  height:90px;
+  object-fit:cover;
+  border-radius:8px;
+  cursor:pointer;
+  border:2px solid #eee;
+  transition: transform .15s, border-color .15s;
+}
+.thumb-img:hover{ transform: scale(1.03); border-color: var(--accent); }
+
+/* main image */
+.main-image-box{
+  flex:0 0 380px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.main-image{
+  width:100%;
+  max-width:380px;
+  height:520px;
+  object-fit:cover;
+  border-radius:12px;
+  box-shadow: var(--card-shadow);
+}
+
+/* right info */
+.right-info{
+  flex:1 1 360px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  min-width:260px;
+}
+
+/* title displayed as H2 (short description) */
+.right-description-title{
+  font-size:20px;
+  font-weight:700;
+  margin:0;
+  color:#333;
+}
+
+/* long description (simple text, no card) */
+.long-description{
+  margin:0;
+  color:#444;
+  line-height:1.55;
+  font-size:15.5px;
+}
+
+/* price */
+.product-price{
+  font-size:28px;
+  color: var(--accent);
+  font-weight:700;
+  margin-top:6px;
+}
+
+/* offers */
+.offer-box{
+  background:#fff7e1;
+  border-left:6px solid var(--accent);
+  padding:10px;
+  border-radius:8px;
+  margin-top:6px;
+}
+.offer-box h3{ margin:0 0 6px 0; font-size:15px; }
+.offer-box ul{ margin:0; padding-left:18px; color:#444; }
+.offer-box li{ margin-bottom:6px; font-size:14px; }
+
+/* buttons row */
+.buttons{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  margin-top:12px;
+  flex-wrap:wrap;
+}
+
+/* common button styles */
+.buy, .add-cart-btn, .like {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 18px;
+  border-radius:10px;
+  border:0;
+  cursor:pointer;
+  font-weight:600;
+  font-size:15px;
+  transition: transform .12s, opacity .12s;
+}
+.buy{ background:var(--accent); color:#fff; }
+.buy:active{ transform:scale(.98); }
+.add-cart-btn{ background:#7a2f2b; color:#fff; padding:10px 14px; }
+.add-cart-btn .buy-icon, .buy .bag-icon { width:20px; height:20px; display:inline-block; }
+.like{ background:#fff; color:var(--accent); border:1px solid #f0e6e3; padding:10px 14px; font-size:18px; }
+
+/* -------------------- Reviews section (3-card slider) -------------------- */
+.lux-review-section {
+  margin-top:34px;
+  background: var(--bg);    /* main section color - change here to affect outside */
+  padding:28px 20px;
+  border-radius:12px;
+  position:relative;
+  overflow:visible;
+  box-shadow: none;
+}
+
+/* section title */
+.lux-review-title{
+  text-align:center;
+  font-size:24px;
+  font-weight:700;
+  color: var(--accent);
+  margin:6px 0 18px;
+}
+
+/* container that masks overflow */
+.lux-review-container{
+  width:100%;
+  overflow:hidden;    /* hide extra cards */
+  padding:6px 0;
+}
+
+/* slider row */
+.lux-review-slider{
+  display:flex;
+  gap:20px;
+  transition: transform .45s cubic-bezier(.22,.9,.3,1);
+  will-change: transform;
+  padding-bottom:6px;
+}
+
+/* single card: default show 3 across */
+.lux-review-card{
+  flex: 0 0 32%;
+  max-width: 32%;
+  background: #fff;
+  border-radius:12px;
+  padding:18px;
+  box-shadow: var(--card-shadow);
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+/* profile circle */
+.lux-profile{
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  background:#d1a675;
+  color:#fff;
+  font-weight:700;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+  flex-shrink:0;
+}
+
+/* header row name + stars */
+.lux-review-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+.lux-review-name{ font-weight:700; color:#333; font-size:15px; }
+.lux-stars{ color:var(--gold); font-size:14px; }
+
+/* text & date */
+.lux-review-text{ color:#444; font-size:14px; line-height:1.45; margin-top:6px; }
+.lux-review-date{ color:var(--muted); font-size:13px; margin-top:auto; }
+
+/* ---------------- Arrows (outside the review section) ---------------- */
+.lux-arrow-global{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  border:0;
+  background:var(--accent);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+  cursor:pointer;
+  z-index:20;
+  box-shadow:0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* place outside to left and right (negative offset keeps them outside container) */
+.lux-arrow-global.left{ left:-26px; }
+.lux-arrow-global.right{ right:-26px; }
+
+/* hover */
+.lux-arrow-global:hover{ transform:translateY(-50%) scale(1.03); }
+
+/* ---------------- Similar fullwidth area (cards in a row) ---------------- */
+.similar-fullwidth{
+  width:100%;
+  background:var(--bg);
+  padding:30px 6px;
+  margin-top:34px;
+  border-radius:12px;
+}
+.similar-heading{
+  text-align:center;
+  font-size:22px;
+  color:var(--accent);
+  margin-bottom:20px;
+}
+.similar-full-grid{
+  display:flex;
+  gap:32px;
+  justify-content:center;
+  align-items:flex-start;
+  overflow-x:auto;
+  padding:10px 8px;
+}
+.similar-full-grid::-webkit-scrollbar{ height:8px; }
+.similar-full-grid::-webkit-scrollbar-thumb{ background:#b48a64; border-radius:8px; }
+
+/* card */
+.similar-full-card{
+  min-width:220px;
+  max-width:240px;
+  background:#fff;
+  padding:12px;
+  border-radius:10px;
+  box-shadow:var(--card-shadow);
+  text-align:center;
+}
+.similar-full-card img{ width:100%; height:240px; object-fit:contain; border-radius:8px; }
+.similar-full-card h3{ margin:10px 0 6px; font-size:15px; font-weight:700; }
+.similar-full-card p{ color:#7a3325; font-weight:700; }
+
+/* ---------------------- Small screens / Responsive ---------------------- */
+/* tablet: show 2 cards in slider and adjust main layout */
+@media (max-width: 1000px){
+  .main-image{ width:340px; height:460px; }
+  .main-image-box{ flex-basis:340px; }
+  .lux-review-card{ flex: 0 0 48%; max-width:48%; }
+  .lux-review-slider{ gap:16px; }
+  .similar-full-grid{ gap:20px; }
+}
+
+/* mobile: stack product row, show 1 card in slider */
+@media (max-width: 760px){
+  .product-row{ flex-direction:column; align-items:center; gap:18px; }
+  .main-image{ width:92%; height:auto; max-width:420px; object-fit:contain; }
+  .main-image-box{ flex-basis:auto; }
+  .thumb-img{ width:64px; height:82px; }
+  .right-info{ width:100%; padding:0 12px; }
+  .lux-review-card{ flex: 0 0 90%; max-width:90%; margin:0 auto; }
+  .lux-review-slider{ gap:14px; padding-left:6px; }
+  .lux-arrow-global.left{ left:6px; }   /* place near edges on small screens */
+  .lux-arrow-global.right{ right:6px; }
+  .similar-full-grid{ gap:14px; padding:8px; }
+  .similar-full-card img{ height:200px; }
+}
+
+/* ensure no accidental horizontal scroll on body */
+html, body { overflow-x:hidden; }

@@ -1,0 +1,546 @@
+/* ---------- Overall Page Background ---------- */
+body {
+  background-color: #fffdf5; /* entire page background */
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* ---------- Product Container ---------- */
+.product-detail {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+  color: #333;
+  background-color: #fffdf5; /* match entire background */
+}
+
+/* ---------- Main Section ---------- */
+.product-main {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  margin-bottom: 50px;
+}
+
+.thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 2px solid #ddd;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.thumb:hover {
+  border-color: #860f10;
+  transform: scale(1.05);
+}
+
+.main-image-container {
+  flex: 1;
+  text-align: center;
+}
+
+.main-image {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.right {
+  flex: 1;
+}
+
+.price {
+  margin-top: 10px;
+  display: flex;
+  gap: 15px;
+  align-items: baseline;
+  margin: 4px 0 16px 0;
+}
+
+.discounted {
+  color: #860f10;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+/* ---------- OFFER BOX ---------- */
+.offer-box {
+  background: #fff7e1;
+  border-left: 5px solid #860f10;
+  padding: 10px; /* reduced padding */
+  border-radius: 8px;
+  margin-top: 6px; /* reduced spacing */
+}
+
+.offer-box h3 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+}
+.original {
+  color: #888;
+  text-decoration: line-through;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px !important;
+}
+
+.buy,
+.cart,
+.like {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.buy {
+  background-color: #860f10;
+  color: #fff;
+}
+
+.cart {
+  background-color: #f3f3f3;
+}
+ 
+.like {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  font-size: 30px;
+}
+
+/* ---------- Detailed Section ---------- */
+.detailed-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 50px 0;
+  background-color: #fffdf5; /* remove any other background */
+  padding: 20px 0;
+}
+
+/* ---------- Detailed Section ---------- */
+.detailed-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 50px 0;
+  background-color: #fffdf5; /* main bg */
+  padding: 20px 0;
+  border-radius: 12px;       /* added: round corners to remove white edges */
+  overflow: hidden;           /* added: ensures no child sticks out with white edges */
+}
+
+.detail-left,
+.detail-right {
+  flex: 1;
+  background-color: #fffdf5; /* added: match section bg to remove white vertical lines */
+  display: flex;             /* added: to control vertical alignment */
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.detail-img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  margin-top: 20px; /* added: move product image slightly downward */
+}
+
+
+/* Paragraph Section */
+.paragraph-section {
+  padding: 20px;
+}
+
+.paragraph-section h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.paragraph-section p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* ---------- Bottom Gallery ---------- */
+.bottom-gallery {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  margin-bottom: 20px;
+}
+
+.bottom-img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.bottom-img:hover {
+  transform: scale(1.05);
+}
+
+.gallery-description {
+  max-width: 900px;
+  margin: auto;
+  font-size: 15px;
+  color: #555;
+}
+
+/* ---------- Product Specifications ---------- */
+.product-specifications {
+  margin-top: 50px;
+  border-top: 1px solid #eee;
+  padding-top: 30px;
+  background-color: #fffdf5; /* match full background */
+}
+
+.product-specifications h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.product-specifications table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.product-specifications td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.spec-key {
+  font-weight: 600;
+  width: 35%;
+  text-transform: capitalize;
+  color: #444;
+}
+
+.spec-value {
+  color: #666;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .product-main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .detailed-section {
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  .right {
+    text-align: center;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+/* ---------- Overall Page Background ---------- */
+body {
+  background-color: #fffdf5;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* ---------- Product Container ---------- */
+.product-detail {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+  color: #333;
+  background-color: #fffdf5;
+}
+
+/* ---------- Main Section ---------- */
+.product-main {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  margin-bottom: 50px;
+}
+
+/* Thumbnails */
+.thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 2px solid #ddd;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.thumb:hover {
+  border-color: #860f10;
+  transform: scale(1.05);
+}
+
+/* Main Image */
+.main-image-container {
+  flex: 1;
+  text-align: center;
+}
+
+.main-image {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Right Section */
+.right {
+  flex: 1;
+}
+
+/* Price */
+.price {
+  margin-top: 10px;
+  display: flex;
+  gap: 15px;
+  align-items: baseline;
+  margin: 4px 0 16px 0; /* 🟢 GAP FIXED */
+}
+
+.discounted {
+  color: #860f10;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.original {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* OFFER BOX */
+.offer-box {
+  background: #fff7e1;
+  border-left: 5px solid #860f10;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 22px !important;  /* 🟢 GAP FIXED */
+}
+
+.buy, .cart, .like {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.buy { background-color: #860f10; color: #fff; }
+.cart { background-color: #f3f3f3; }
+.like {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  font-size: 30px;
+}
+
+/* ---------- Detailed Section ---------- */
+.detailed-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 50px 0;
+  background-color: #fffdf5;
+  padding: 20px 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.detail-left, .detail-right {
+  flex: 1;
+  background-color: #fffdf5;
+}
+
+.detail-img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  margin: 20px auto;
+}
+
+/* Paragraph Section */
+.paragraph-section {
+  padding: 20px;
+}
+
+.paragraph-section h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.paragraph-section p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* ---------- Bottom Gallery ---------- */
+.bottom-gallery {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+/* ---------- Product Specifications ---------- */
+.product-specifications {
+  margin-top: 50px;
+  border-top: 1px solid #eee;
+  padding-top: 30px;
+  background: #fffdf5;
+}
+
+/* ---------- RESPONSIVE SECTION ---------- */
+
+/* Tablets / Small Laptops */
+@media (max-width: 1024px) {
+  .product-main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .thumbnails {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .thumb {
+    width: 70px;
+    height: 70px;
+  }
+
+  .main-image {
+    max-width: 380px;
+  }
+
+  .right {
+    width: 90%;
+    margin-top: 20px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+}
+
+/* Mobile Screens */
+@media (max-width: 600px) {
+
+  .product-detail {
+    padding: 20px 10px;
+  }
+
+  .product-main {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .thumbnails {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .thumb {
+    width: 60px;
+    height: 60px;
+  }
+
+  .main-image {
+    max-width: 300px;
+  }
+
+  .price {
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .offer-box {
+    font-size: 14px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .buy, .cart, .like {
+    width: 100%;
+    text-align: center;
+  }
+
+  .detailed-section {
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+  }
+
+  .product-specifications td {
+    font-size: 14px;
+  }
+}
